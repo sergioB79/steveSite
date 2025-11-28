@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio de Artista Digital</title>
+  <meta name="description" content="Portfólio moderno e responsivo para artista digital. Mostra projetos, bio e contacto.">
+  <meta property="og:title" content="Portfólio de Artista Digital">
+  <meta property="og:description" content="Portfólio moderno e responsivo para artista digital.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seu-usuario.github.io/seu-repo">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__content">
+      <div class="brand">
+        <span class="brand__mark">AD</span>
+        <span class="brand__text">Artista Digital</span>
+      </div>
+      <nav class="nav" aria-label="Principal">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+        <ul class="nav__list" id="menu">
+          <li><a href="#hero" class="nav__link">Início</a></li>
+          <li><a href="#about" class="nav__link">Sobre</a></li>
+          <li><a href="#portfolio" class="nav__link">Portfólio</a></li>
+          <li><a href="#contact" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Artista Digital · 3D · Motion</p>
+          <h1>Imaginação em alta definição.</h1>
+          <p class="lede">Portfólio para destacar narrativas visuais, ilustrações digitais e motion design com uma experiência fluida e responsiva.</p>
+          <div class="hero__actions">
+            <a class="button primary" href="#portfolio">Ver projetos</a>
+            <a class="button ghost" href="#contact">Fala comigo</a>
+          </div>
+          <div class="socials" aria-label="Redes sociais">
+            <a aria-label="Instagram" target="_blank" rel="noreferrer" href="https://instagram.com">
+              <span class="icon icon--ig" aria-hidden="true"></span>
+            </a>
+            <a aria-label="Behance" target="_blank" rel="noreferrer" href="https://behance.net">
+              <span class="icon icon--behance" aria-hidden="true"></span>
+            </a>
+            <a aria-label="ArtStation" target="_blank" rel="noreferrer" href="https://artstation.com">
+              <span class="icon icon--artstation" aria-hidden="true"></span>
+            </a>
+            <a aria-label="Dribbble" target="_blank" rel="noreferrer" href="https://dribbble.com">
+              <span class="icon icon--dribbble" aria-hidden="true"></span>
+            </a>
+            <a aria-label="X/Twitter" target="_blank" rel="noreferrer" href="https://x.com">
+              <span class="icon icon--twitter" aria-hidden="true"></span>
+            </a>
+            <a aria-label="GitHub" target="_blank" rel="noreferrer" href="https://github.com">
+              <span class="icon icon--github" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="Arte digital de demonstração">
+          </div>
+          <div class="badge">Portfólio 2025</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container section__header">
+        <p class="eyebrow">Sobre</p>
+        <h2>Crio universos visuais que respiram emoção.</h2>
+        <p class="section__lede">Texto placeholder: escreva aqui um parágrafo curto sobre quem é, áreas de atuação (ilustração digital, concept art, 3D, motion) e o que torna o seu estilo único.</p>
+      </div>
+      <div class="container about__grid">
+        <div class="about__card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80" alt="Retrato do artista" class="about__portrait">
+        </div>
+        <div class="about__card about__details">
+          <h3>Serviços</h3>
+          <ul class="pill-list">
+            <li>Ilustração Editorial</li>
+            <li>Concept Art</li>
+            <li>Design de Personagens</li>
+            <li>3D + Motion</li>
+          </ul>
+          <h3>Processo</h3>
+          <p>Pesquisa, sketch, narrativa visual, modelação, texturas e motion. Partilho rascunhos e iterações para colaboração rápida.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <div class="container section__header">
+        <p class="eyebrow">Portfólio</p>
+        <h2>Projetos em destaque</h2>
+        <p class="section__lede">Os cartões abaixo são gerados dinamicamente a partir de `assets/js/main.js`. Edite o array de projetos e publique.</p>
+      </div>
+      <div class="container">
+        <div class="filters" aria-label="Filtros de tipo de projeto">
+          <button class="chip is-active" data-filter="all">Tudo</button>
+          <button class="chip" data-filter="Ilustração">Ilustração</button>
+          <button class="chip" data-filter="3D">3D</button>
+          <button class="chip" data-filter="Motion">Motion</button>
+          <button class="chip" data-filter="Concept">Concept</button>
+        </div>
+        <div class="grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact__grid">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Vamos falar sobre o seu próximo projeto.</h2>
+          <p class="section__lede">Envie um email ou use o formulário. Explico no README como ligar a um serviço de formulários (Formspree/Getform) ou usar mailto.</p>
+          <div class="contact__email">
+            <span class="email" id="emailValue">nome@exemplo.com</span>
+            <button class="button ghost small" id="copyEmail">Copiar email</button>
+            <span class="copy-feedback" aria-live="assertive"></span>
+          </div>
+        </div>
+        <div>
+          <form class="contact__form" action="https://formspree.io/f/xyz" method="POST">
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" placeholder="O seu nome" required>
+            <label for="email">Email</label>
+            <input id="email" name="_replyto" type="email" placeholder="email@exemplo.com" required>
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" placeholder="Conte-me mais sobre o projeto" required></textarea>
+            <button type="submit" class="button primary full">Enviar</button>
+            <p class="form-note">Sem backend? Troque o action por um mailto ou serviço externo. Veja o README.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>© <span id="year"></span> Artista Digital — Todos os direitos reservados.</p>
+      <a class="back-to-top" href="#hero">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Fechar" data-close-modal>&times;</button>
+      <div class="modal__body">
+        <img id="modalImage" src="" alt="">
+        <div class="modal__text">
+          <p class="eyebrow" id="modalType"></p>
+          <h3 id="modalTitle"></h3>
+          <p id="modalDescription"></p>
+          <div class="modal__links" id="modalLinks"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
